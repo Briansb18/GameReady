@@ -10,7 +10,7 @@
 
 Every problem comes with a plain-language fix.
 
-> **Status:** v0.3.0: command line + Blender add-on with one-click fixes. Early days: tested on Windows with Blender 3.3 and 4.2. [Bug reports welcome.](https://github.com/Briansb18/GameReady/issues)
+> **Status:** v0.3.0: command line + Blender add-on with one-click fixes. Early days: tested on Windows with Blender 3.3, 4.2 and 5.3. [Bug reports welcome.](https://github.com/Briansb18/GameReady/issues)
 
 **[Download the latest release](https://github.com/Briansb18/GameReady/releases/latest)**
 
@@ -79,7 +79,7 @@ All budgets and thresholds live in [`gameready_core/targets.json`](gameready_cor
 **How the stretch check grades:** it measures every edge of the skin in each animation against the rest pose. An animation warns when more than 0.25% of the skin stretches past 1.6x, and fails past 0.5%. A professionally rigged mannequin averages about 0.1%.
 
 ## Not tested yet
-macOS and Linux, Blender 4.3 and newer (should work; tell us if it doesn't), and `.obj` / `.gltf` files.
+macOS and Linux, Blender versions between 4.3 and 5.2 (should work; tell us if they don't), and `.obj` / `.gltf` files.
 
 ## Support GameReady
 GameReady is free. If it saves you time, you can [sponsor it on GitHub](https://github.com/sponsors/Briansb18). Bugs and ideas go in [Issues](https://github.com/Briansb18/GameReady/issues).
