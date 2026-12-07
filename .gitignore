@@ -1,0 +1,11 @@
+gameready-reports/
+test-reports/
+__pycache__/
+*.pyc
+.env
+.env.*
+dist/
+
+# private design notes and local test output
+DESIGN.md
+test-reports-web/

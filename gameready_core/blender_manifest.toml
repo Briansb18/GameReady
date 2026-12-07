@@ -1,0 +1,20 @@
+schema_version = "1.0.0"
+
+id = "gameready"
+version = "0.3.0"
+name = "GameReady"
+tagline = "Check if a 3D model is ready for a game"
+# Before publishing on extensions.blender.org, add a contact email: "ArcadeAI <email>"
+maintainer = "ArcadeAI"
+type = "add-on"
+website = "https://arcadeai.io"
+tags = ["Animation", "Mesh", "Rigging", "Game Engine"]
+
+blender_version_min = "4.2.0"
+license = ["SPDX:GPL-3.0-or-later"]
+
+[permissions]
+files = "Exports the model to a temporary file and writes check reports and pictures to a folder"
+
+[build]
+paths_exclude_pattern = ["__pycache__/", "*.pyc"]

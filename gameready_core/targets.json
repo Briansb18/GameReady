@@ -1,0 +1,64 @@
+{
+  "_about": "GameReady settings. Every limit the checks grade against lives here, not in the code. Budgets are per model. First guesses, to be tuned on real models.",
+  "default_target": "pc",
+  "fail_factor": 2.0,
+  "targets": {
+    "web": {
+      "label": "Web / ArcadeAI",
+      "triangles": 10000,
+      "max_texture": 1024,
+      "texture_mb": 16,
+      "bones": 60,
+      "influences": 4,
+      "file_mb": 5
+    },
+    "mobile": {
+      "label": "Mobile",
+      "triangles": 15000,
+      "max_texture": 2048,
+      "texture_mb": 32,
+      "bones": 75,
+      "influences": 4,
+      "file_mb": 10
+    },
+    "pc": {
+      "label": "PC / console",
+      "triangles": 50000,
+      "max_texture": 4096,
+      "texture_mb": 128,
+      "bones": 150,
+      "influences": 4,
+      "file_mb": 50
+    }
+  },
+  "stretch": {
+    "_about": "Edge ratio = posed length / rest length. Grades on how much of the skin stretches past 'ratio'. Tuned on a professionally rigged mannequin (UAL1): average 0.09%, worst animation 0.22% over x1.6 at 8 frames, so the warn line sits just above it.",
+    "frames_per_animation": 8,
+    "ratio": 1.6,
+    "heat_orange": 1.3,
+    "warn_pct": 0.25,
+    "fail_pct": 0.5,
+    "warn_max": 4.0,
+    "fail_max": 25.0,
+    "fail_min": 0.01,
+    "min_edge_fraction": 0.25
+  },
+  "mesh": {
+    "tiny_island_fraction": 0.001,
+    "flipped_warn_pct": 1.0,
+    "nonmanifold_warn": 10,
+    "unweighted_fail_pct": 1.0,
+    "max_size_m": 50.0,
+    "min_size_m": 0.05,
+    "lying_down_ratio": 0.25,
+    "origin_tolerance": 0.05
+  },
+  "fixes": {
+    "_about": "The add-on's Fix buttons. Every fix works on a copy of the model; the original is hidden, not changed.",
+    "triangle_margin": 0.95,
+    "triangle_min_per_mesh": 200,
+    "texture_min_px": 256,
+    "size_steps_big": [0.01, 0.1, 0.001, 0.0001],
+    "size_steps_small": [100, 10, 1000]
+  }
+}
