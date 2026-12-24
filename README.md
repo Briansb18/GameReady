@@ -65,7 +65,14 @@ Reads `.glb`, `.gltf`, `.fbx` and `.obj`.
 
 It writes an HTML report for each model (plus a summary page when you check several). The reports folder gets a `.gdignore` file, so Godot won't import the report pictures.
 
-**Exit code:** 0 = passed or warnings only, 1 = something failed, 2 = couldn't run. You can use it in build scripts.
+### Fix models in one command
+```
+python gameready_fix.py model.glb --target web
+python gameready_fix.py a.glb b.fbx c.glb
+```
+Checks each model, applies every standard fix it needs, checks again, and puts the fixed `.glb` with before and after reports in `./gameready-fixed`. When nothing fails any more it also makes a zip. If something needs work by hand, such as a stretched animation, it says so and makes no zip. Your original is never changed. Look at the "after" pictures before you use the result.
+
+**Exit code** (checker): 0 = passed or warnings only, 1 = something failed, 2 = couldn't run. You can use it in build scripts.
 
 ## Grades
 - **PASS:** fine for the target.
