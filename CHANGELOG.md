@@ -1,5 +1,8 @@
 # Changelog
 
+## Unreleased
+- `gameready_fix.py`: check, fix and re-check models from the command line, with before and after reports and a zip.
+
 ## 0.3.0
 - **Fix it** panel in the Blender add-on: one-click fixes that work on a copy of your model (the original is hidden, never changed):
   - remove loose bits

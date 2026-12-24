@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Game-ready model fixes</title>
+<meta name="claude:search" content="A sales page for a 3D model repair service: AI-generated models checked for free and fixed for $5, or five for $20. Visitors drag a slider over a teal cartoon creature to compare its wireframe before and after, see the measured results, prices and how to order. Bright yellow poster look. Also known as a landing page or freelance offer.">
+<meta name="description" content="Free check for your AI-generated 3D model. $5 to make it game-ready.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Nunito+Sans:wght@400;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0c2529);--ink:light-dark(#0c2529,#f3fbfb);--teal:light-dark(#12636e,#7fd6e0);--line:light-dark(#c9dcde,#2b5057)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Nunito Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,.n{font-family:"Lilita One","Arial Black",sans-serif;font-weight:400;line-height:1.05;margin:0;text-wrap:balance}
+h1{font-size:clamp(34px,5.4vw,52px)}h2{font-size:clamp(28px,4vw,40px);margin-bottom:24px}
+p{max-width:62ch;margin:14px 0}
+section,footer{padding:clamp(36px,5vw,68px) max(5vw,16px,calc((100vw - 1160px)/2))}
+.hero{background:#ffcb3d;color:#0c2529;display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:center;padding-block:28px}
+.btn{display:inline-block;background:#0c2529;color:#fff;font-weight:700;text-decoration:none;padding:14px 24px;border-radius:12px;margin-top:8px}
+.btn.o{background:#ff8a3c;color:#0c2529}
+a:focus-visible,input:focus-visible{outline:3px solid #ff8a3c;outline-offset:3px}
+.cmp{position:relative;aspect-ratio:1;max-width:560px;width:100%;margin:auto;--x:50%}
+.cmp img{position:absolute;inset:0;width:100%;height:100%}
+.cmp .b{clip-path:inset(0 calc(100% - var(--x)) 0 0)}.cmp .a{clip-path:inset(0 0 0 var(--x))}
+.cmp i{position:absolute;top:0;bottom:0;left:var(--x);width:4px;margin-left:-2px;background:#0c2529;pointer-events:none}
+.cmp i::after{content:"\2194";position:absolute;top:50%;left:50%;translate:-50% -50%;width:44px;height:44px;border-radius:50%;background:#0c2529;color:#fff;font:700 24px/42px sans-serif;text-align:center}
+.cmp input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;margin:0;touch-action:pan-y}
+.cmp:focus-within i::after{outline:3px solid #fff}
+.cap{display:flex;justify-content:space-between;font-weight:700;max-width:560px;margin:auto}
+.small{font-size:14px}
+dl{margin:0}.r{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:12px;align-items:baseline;border-top:2px solid var(--line);padding:14px 0}
+.r dt{font-weight:700}.r dd{margin:0}.r .n{font-size:clamp(19px,3vw,30px);color:var(--teal)}
+.price{background:#12636e;color:#fff}.g{display:grid;grid-template-columns:repeat(3,1fr);gap:36px}
+.price .n{font-size:48px;color:#ffcb3d}.price b{font-size:20px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:40px}ol{padding-left:22px;margin:0}li{margin-bottom:12px}
+.end{background:#ffcb3d;color:#0c2529}footer{font-size:15px;padding-block:28px}footer a{color:var(--teal)}
+@media(max-width:680px){.hero,.g,.two{grid-template-columns:1fr}.g{gap:20px}.cmp{max-width:360px}.cap{max-width:360px}}
+</style></head><body>
+<section class="hero">
+<div><h1>Your AI-made 3D model, ready for your game</h1>
+<p>Models from Meshy, Tripo, Hunyuan3D and Rodin can look great and still be far too heavy, 100x too big or full of floating bits. Get a free check, then a fixed file for $5.</p>
+<a class="btn" data-order href="https://github.com/Briansb18/GameReady/issues/new">Get a free check</a></div>
+<div><div class="cmp" id="cmp"><img class="b" src="before.webp" alt="Before: creature with an extremely dense wireframe and loose fragments floating around it"><img class="a" src="after.webp" alt="After: the same creature with a light, clean wireframe and no fragments"><i></i><input id="cut" type="range" min="0" max="100" value="50" aria-label="Compare before and after"></div>
+<div class="cap"><span>Before: 162,104 triangles</span><span>After: 9,500</span></div></div>
+</section>
+<section><h2>Same creature, 28 times smaller file</h2>
+<dl id="rows"></dl>
+<p class="small">This is our own demo model, broken on purpose with common faults, then repaired with GameReady and graded against its web budget. Your results depend on your model. Fine detail can soften when triangles are reduced.</p></section>
+<section class="price"><h2>What it costs</h2><div class="g">
+<div><div class="n">Free</div><b>The check</b><p>A report on what will break in your engine and how to fix each problem.</p></div>
+<div><div class="n">$5</div><b>The fix, per model</b><p>Triangles, textures, size, origin, loose bits and bones per vertex, for web, mobile or PC. You get the file and a new report.</p><p><b>5 models for $20.</b> Send them together or one at a time.</p></div>
+<div><div class="n">Quote</div><b>Torn animations</b><p>Skin that rips or stretches needs re-weighting by hand. You get a price before any work starts.</p></div>
+</div></section>
+<section class="two"><div><h2>How it works</h2><ol>
+<li>Send a link to your model and say whether it's for web, mobile or PC.</li>
+<li>Read your free report. If you can fix it yourself, great.</li>
+<li>Want it done for you? Pay $5, or $20 for 5 models, and get each fixed file within 2 days.</li></ol></div>
+<div><h2>Good to know</h2><p>If the listed problems can't be fixed, you get your money back.</p>
+<p>Your original file is never changed. Send only models you have the right to edit.</p>
+<p>Prefer to do it yourself? <a style="color:var(--teal)" href="https://github.com/Briansb18/GameReady">GameReady is free and open source</a>.</p></div></section>
+<section class="end"><h2>Find out what's wrong with your model</h2>
+<p>Requests go through GitHub and are public, so don't attach a private model there. Ask for a private way to send it instead.</p>
+<a class="btn" data-order href="https://github.com/Briansb18/GameReady/issues/new">Get a free check</a></section>
+<footer>Made by the maker of <a href="https://github.com/Briansb18/GameReady">GameReady</a>.</footer>
+<script>{
+const rows=[["Triangles","162,104","9,500"],["File size","9.7 MB","0.34 MB"],["Texture memory","85 MB","5 MB"],["Height","196 m","1.96 m"],["Floating bits","14","0"],["Overall grade","Fail","Pass"]];
+document.getElementById("rows").innerHTML=rows.map(r=>`<div class="r"><dt>${r[0]}</dt><dd>${r[1]}</dd><dd class="n">${r[2]}</dd></div>`).join("");
+const cut=document.getElementById("cut"),set=()=>document.getElementById("cmp").style.setProperty("--x",cut.value+"%");
+cut.addEventListener("input",set);set();
+const q="?title="+encodeURIComponent("Free model check")+"&body="+encodeURIComponent("Link to my model (this issue is public):\n\nMade with (Meshy, Tripo, other):\n\nFor web, mobile or PC:\n\nWhat's going wrong, if you know:\n");
+document.querySelectorAll("[data-order]").forEach(a=>a.href+=q);
+}</script></body></html>
